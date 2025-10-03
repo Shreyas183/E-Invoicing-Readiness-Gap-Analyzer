@@ -1,0 +1,22 @@
+{
+  "name": "e-invoicing-analyzer-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parse": "^5.5.6",
+    "dayjs": "^1.11.13",
+    "express": "^4.19.2",
+    "pdfkit": "^0.14.0",
+    "multer": "^1.4.5-lts.1",
+    "nanoid": "^5.0.7",
+    "sqlite3": "^5.1.7"
+  }
+}
+
+
